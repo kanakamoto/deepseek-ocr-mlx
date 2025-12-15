@@ -1,0 +1,27 @@
+[project]
+name = "deepseek-ocr-mlx"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=5.49.1",
+    "jupyter>=1.1.1",
+    "marimo[lsp]>=0.17.2",
+    "mlx>=0.29.3",
+    "mlx-lm>=0.28.3",
+    "mlx-vlm>=0.3.5",
+    "nbformat>=5.10.4",
+    "openai>=2.6.1",
+    "pdf2image>=1.17.0",
+    "tqdm>=4.67.1",
+]
+# Language server configuration
+[tool.marimo.language_servers.pylsp]
+enabled = true               # Enable/disable the Python language server
+enable_mypy = true           # Type checking with mypy (enabled by default, if installed)
+enable_ruff = true           # Linting with ruff (enabled by default, if installed)
+enable_flake8 = false        # Linting with flake8
+enable_pydocstyle = false    # Check docstring style
+enable_pylint = false        # Linting with pylint
+enable_pyflakes = false      # Syntax checking with pyflakes
